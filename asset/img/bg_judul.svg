@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Base atmospheric gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#072246"/>
+      <stop offset="48%" stop-color="#135d9d"/>
+      <stop offset="100%" stop-color="#0a857a"/>
+    </linearGradient>
+
+    <!-- Soft ambient glows -->
+    <radialGradient id="glowTeal" cx="85%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.34"/>
+      <stop offset="60%" stop-color="#0d9488" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0d9488" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGoldLeft" cx="14%" cy="76%" r="34%">
+      <stop offset="0%" stop-color="#ffd447" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyanRight" cx="88%" cy="76%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="centerVignette" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#0b3568" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#04152b" stop-opacity="0.45"/>
+    </radialGradient>
+
+    <!-- Electron glow -->
+    <radialGradient id="electronCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8d6" stop-opacity="1"/>
+      <stop offset="38%" stop-color="#ffd447" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Beaker glass gradients -->
+    <linearGradient id="glassBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="22%" stop-color="#e0f2fe" stop-opacity="0.10"/>
+      <stop offset="78%" stop-color="#bae6fd" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="liquidAmber" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="liquidBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.78"/>
+    </linearGradient>
+    <linearGradient id="electrodeZinc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="45%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="electrodeCopper" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="45%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#9a3412"/>
+    </linearGradient>
+    <linearGradient id="wireGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffd447" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#fef08a" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="saltBridgeGrad" x1="0%" y1="100%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.20"/>
+    </linearGradient>
+
+    <filter id="softBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="glowSm" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 1. Background Base -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+  <rect width="1280" height="720" fill="url(#glowTeal)"/>
+  <rect width="1280" height="720" fill="url(#glowGoldLeft)"/>
+  <rect width="1280" height="720" fill="url(#glowCyanRight)"/>
+  <rect width="1280" height="720" fill="url(#centerVignette)"/>
+
+  <!-- 2. Subtle scientific dot grid on edges -->
+  <g fill="#bae6fd" fill-opacity="0.13">
+    <circle cx="48" cy="64" r="2"/><circle cx="96" cy="64" r="2"/><circle cx="144" cy="64" r="2"/><circle cx="192" cy="64" r="2"/>
+    <circle cx="48" cy="112" r="2"/><circle cx="96" cy="112" r="2"/><circle cx="144" cy="112" r="2"/>
+    <circle cx="48" cy="160" r="2"/><circle cx="96" cy="160" r="2"/>
+    <circle cx="1088" cy="64" r="2"/><circle cx="1136" cy="64" r="2"/><circle cx="1184" cy="64" r="2"/><circle cx="1232" cy="64" r="2"/>
+    <circle cx="1136" cy="112" r="2"/><circle cx="1184" cy="112" r="2"/><circle cx="1232" cy="112" r="2"/>
+    <circle cx="1184" cy="160" r="2"/><circle cx="1232" cy="160" r="2"/>
+  </g>
+
+  <!-- 3. Soft Molecular Hexagons (top-left & top-right) -->
+  <g fill="none" stroke="#e0f2fe" stroke-opacity="0.14" stroke-width="2">
+    <!-- Left cluster -->
+    <polygon points="105,120 140,140 140,180 105,200 70,180 70,140"/>
+    <polygon points="175,160 210,180 210,220 175,240 140,220 140,180"/>
+    <polygon points="105,200 140,220 140,260 105,280 70,260 70,220"/>
+    <line x1="140" y1="140" x2="175" y2="120"/>
+    <circle cx="175" cy="120" r="4" fill="#7dd3fc" fill-opacity="0.28" stroke="none"/>
+    <circle cx="210" cy="220" r="5" fill="#ffd447" fill-opacity="0.32" stroke="none"/>
+    <!-- Right cluster -->
+    <polygon points="1165,130 1200,150 1200,190 1165,210 1130,190 1130,150"/>
+    <polygon points="1095,170 1130,190 1130,230 1095,250 1060,230 1060,190"/>
+    <polygon points="1165,210 1200,230 1200,270 1165,290 1130,270 1130,230"/>
+    <circle cx="1095" cy="170" r="4" fill="#5eead4" fill-opacity="0.35" stroke="none"/>
+    <circle cx="1200" cy="150" r="5" fill="#ffd447" fill-opacity="0.32" stroke="none"/>
+  </g>
+
+  <!-- 4. Ambient soft bokeh orbs -->
+  <g filter="url(#softBlur)">
+    <circle cx="220" cy="145" r="42" fill="#38bdf8" fill-opacity="0.16"/>
+    <circle cx="1050" cy="120" r="56" fill="#2dd4bf" fill-opacity="0.16"/>
+    <circle cx="310" cy="610" r="65" fill="#ffd447" fill-opacity="0.13"/>
+    <circle cx="965" cy="610" r="70" fill="#38bdf8" fill-opacity="0.15"/>
+  </g>
+
+  <!-- 5. Sweeping curved electron flow arcs (open in center!) -->
+  <g fill="none">
+    <!-- Top graceful subtle wave -->
+    <path d="M -20,250 C 260,35 1020,35 1300,250" stroke="url(#wireGrad)" stroke-width="2" stroke-dasharray="6 10" stroke-opacity="0.35"/>
+    <!-- Lower bridge arc behind beakers -->
+    <path d="M 145,455 C 210,165 1070,165 1135,455" stroke="url(#wireGrad)" stroke-width="2.5" stroke-dasharray="8 12" stroke-opacity="0.28"/>
+    <!-- Delicate bottom horizon ribbon -->
+    <path d="M 0,655 Q 320,610 640,655 T 1280,645 L 1280,720 L 0,720 Z" fill="#041830" fill-opacity="0.40"/>
+    <path d="M 0,680 Q 380,635 760,678 T 1280,668 L 1280,720 L 0,720 Z" fill="#031225" fill-opacity="0.48"/>
+  </g>
+
+  <!-- 6. Stylized Left Beaker (Anode / Oxidation visual) -->
+  <g transform="translate(65, 395)">
+    <!-- Electrode plate -->
+    <rect x="78" y="-38" width="28" height="205" rx="5" fill="url(#electrodeZinc)" opacity="0.92"/>
+    <rect x="82" y="-38" width="6" height="205" rx="2" fill="#f1f5f9" opacity="0.35"/>
+    <!-- Liquid -->
+    <path d="M 22,95 L 178,95 L 178,225 Q 178,255 148,255 L 52,255 Q 22,255 22,225 Z" fill="url(#liquidAmber)"/>
+    <ellipse cx="100" cy="95" rx="78" ry="12" fill="#fef08a" fill-opacity="0.42"/>
+    <!-- Rising bubbles -->
+    <g fill="#fffbeb" fill-opacity="0.58">
+      <circle cx="62" cy="185" r="7"/>
+      <circle cx="50" cy="150" r="4.5"/>
+      <circle cx="72" cy="128" r="3.5"/>
+      <circle cx="132" cy="175" r="6"/>
+      <circle cx="148" cy="138" r="4"/>
+      <circle cx="122" cy="116" r="3"/>
+    </g>
+    <!-- Glass vessel -->
+    <path d="M 18,24 L 18,225 Q 18,260 53,260 L 147,260 Q 182,260 182,225 L 182,24" fill="url(#glassBody)" stroke="#e0f2fe" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Glass rim -->
+    <ellipse cx="100" cy="24" rx="86" ry="11" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3.5"/>
+    <!-- Specular shine -->
+    <path d="M 38,52 L 38,218" stroke="#ffffff" stroke-opacity="0.38" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- 7. Stylized Right Beaker (Cathode / Reduction visual) -->
+  <g transform="translate(1015, 395)">
+    <!-- Electrode plate -->
+    <rect x="94" y="-38" width="28" height="205" rx="5" fill="url(#electrodeCopper)" opacity="0.92"/>
+    <rect x="98" y="-38" width="6" height="205" rx="2" fill="#ffedd5" opacity="0.35"/>
+    <!-- Liquid -->
+    <path d="M 22,95 L 178,95 L 178,225 Q 178,255 148,255 L 52,255 Q 22,255 22,225 Z" fill="url(#liquidBlue)"/>
+    <ellipse cx="100" cy="95" rx="78" ry="12" fill="#bae6fd" fill-opacity="0.45"/>
+    <!-- Rising bubbles -->
+    <g fill="#e0f2fe" fill-opacity="0.62">
+      <circle cx="64" cy="192" r="6"/>
+      <circle cx="52" cy="152" r="4"/>
+      <circle cx="136" cy="180" r="7"/>
+      <circle cx="146" cy="142" r="4.5"/>
+      <circle cx="130" cy="118" r="3"/>
+    </g>
+    <!-- Glass vessel -->
+    <path d="M 18,24 L 18,225 Q 18,260 53,260 L 147,260 Q 182,260 182,225 L 182,24" fill="url(#glassBody)" stroke="#e0f2fe" stroke-opacity="0.55" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Glass rim -->
+    <ellipse cx="100" cy="24" rx="86" ry="11" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3.5"/>
+    <!-- Specular shine -->
+    <path d="M 162,52 L 162,218" stroke="#ffffff" stroke-opacity="0.32" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- 8. Glowing golden electron particles floating gracefully -->
+  <g filter="url(#glowSm)">
+    <circle cx="160" cy="315" r="14" fill="url(#electronCore)"/>
+    <circle cx="245" cy="252" r="10" fill="url(#electronCore)"/>
+    <circle cx="355" cy="212" r="8" fill="url(#electronCore)"/>
+    <circle cx="925" cy="212" r="8" fill="url(#electronCore)"/>
+    <circle cx="1035" cy="252" r="10" fill="url(#electronCore)"/>
+    <circle cx="1120" cy="315" r="14" fill="url(#electronCore)"/>
+
+    <circle cx="285" cy="142" r="7" fill="url(#electronCore)"/>
+    <circle cx="995" cy="142" r="7" fill="url(#electronCore)"/>
+    <circle cx="195" cy="355" r="6" fill="url(#electronCore)"/>
+    <circle cx="1085" cy="355" r="6" fill="url(#electronCore)"/>
+  </g>
+
+  <!-- 9. Subtle floating glass bubbles across periphery -->
+  <g fill="#e0f2fe" fill-opacity="0.14" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.5">
+    <circle cx="285" cy="520" r="11"/>
+    <circle cx="315" cy="480" r="6"/>
+    <circle cx="995" cy="515" r="12"/>
+    <circle cx="962" cy="472" r="6.5"/>
+    <circle cx="390" cy="105" r="9"/>
+    <circle cx="890" cy="95" r="8"/>
+    <circle cx="62" cy="310" r="8"/>
+    <circle cx="1218" cy="300" r="9"/>
+  </g>
+</svg>
